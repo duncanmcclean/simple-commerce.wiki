@@ -1,0 +1,1 @@
+You need a license to use Simple Commerce in production, you can purchase one on the Statamic Marketplace.
