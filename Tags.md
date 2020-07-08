@@ -114,3 +114,30 @@ TODO
 ### Redeem coupon
 
 ### Remove coupon
+
+## Customer
+
+### Get customer
+
+
+### Update customer
+
+### Get customer's orders
+
+### Get order by customer
+
+## Gateways
+
+### All gateways
+
+### Get a gateway
+
+## Shipping
+
+### Get shipping options
+
+### Choose a shipping option
+
+## Get countries
+
+## Get currencies
