@@ -30,10 +30,10 @@ This method will return an instance of a Statamic entry for the order.
 This method will return an array with various bits of data.
 
 ## `billingAddress()`
-This method returns the order's billing [address](https://github.com/doublethreedigital/simple-commerce/wiki/Data-Address), it will return an `Address` object.
+This method returns the order's billing [address](https://github.com/doublethreedigital/simple-commerce/wiki/Data%5CAddress), it will return an `Address` object.
 
 ## `shippingAddress()`
-This method returns the order's shipping [address](https://github.com/doublethreedigital/simple-commerce/wiki/Data-Address), it will return an `Address` object.
+This method returns the order's shipping [address](https://github.com/doublethreedigital/simple-commerce/wiki/Data%5CAddress), it will return an `Address` object.
 
 ## `redeemCoupon(string $code)`
 This method can be used to redeem a coupon, with the coupon's slug/code.
