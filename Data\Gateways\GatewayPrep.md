@@ -2,6 +2,10 @@
 * `request`
 * `order`
 
+```php
+public function prepare(GatewayPrep $data): GatewayResponse
+```
+
 ## `request()`
 This method will return a Laravel Request object.
 
