@@ -20,6 +20,15 @@ Behind the scenes, to attach each of the contracts to a repository class, we are
 
 ## Documentation Index
 
+**Data**
+* [Address](https://github.com/doublethreedigital/simple-commerce/wiki/Data%5CAddress)
+* [Countries](https://github.com/doublethreedigital/simple-commerce/wiki/Data%5CCountries)
+* [Currencies](https://github.com/doublethreedigital/simple-commerce/wiki/Data%5CCurrencies)
+* [Gateways\BaseGateway](https://github.com/doublethreedigital/simple-commerce/wiki/Data%5CGateways%5CBaseGateway)
+* [Gateways\GatewayPrep](https://github.com/doublethreedigital/simple-commerce/wiki/Data%5CGateways%5CGatewayPrep)
+* [Gateways\GatewayPurchase](https://github.com/doublethreedigital/simple-commerce/wiki/Data%5CGateways%5CGatewayPurchase)
+* [Gateways\GatewayResponse](https://github.com/doublethreedigital/simple-commerce/wiki/Data%5CGateways%5CGatewayResponse)
+
 **Facades**
 
 **Repositories**
