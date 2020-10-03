@@ -41,6 +41,12 @@ Behind the scenes, to attach each of the contracts to a repository class, we are
 * [StockRunOut](https://github.com/doublethreedigital/simple-commerce/wiki/Events%5CStockRunOut)
 
 **Facades**
+* [Cart](https://github.com/doublethreedigital/simple-commerce/wiki/Facades%5CCart)
+* [Coupon](https://github.com/doublethreedigital/simple-commerce/wiki/Facades%5CCoupon)
+* [Currency](https://github.com/doublethreedigital/simple-commerce/wiki/Facades%5CCurrency)
+* [Customer](https://github.com/doublethreedigital/simple-commerce/wiki/Facades%5CCustomer)
+* [Gateway](https://github.com/doublethreedigital/simple-commerce/wiki/Facades%5CGateway)
+* [Product](https://github.com/doublethreedigital/simple-commerce/wiki/Facades%5CProduct)
 
 **Repositories**
 
