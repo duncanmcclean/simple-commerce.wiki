@@ -29,6 +29,17 @@ Behind the scenes, to attach each of the contracts to a repository class, we are
 * [Gateways\GatewayPurchase](https://github.com/doublethreedigital/simple-commerce/wiki/Data%5CGateways%5CGatewayPurchase)
 * [Gateways\GatewayResponse](https://github.com/doublethreedigital/simple-commerce/wiki/Data%5CGateways%5CGatewayResponse)
 
+**Events**
+* [CartCompleted](https://github.com/doublethreedigital/simple-commerce/wiki/Events%5CCartCompleted)
+* [CartSaved](https://github.com/doublethreedigital/simple-commerce/wiki/Events%5CCartSaved)
+* [CartUpdated](https://github.com/doublethreedigital/simple-commerce/wiki/Events%5CCartUpdated)
+* [CouponRedeemed](https://github.com/doublethreedigital/simple-commerce/wiki/Events%5CCouponRedeemed)
+* [CustomerAddedToCart](https://github.com/doublethreedigital/simple-commerce/wiki/Events%5CCustomerAddedToCart)
+* [PostCheckout](https://github.com/doublethreedigital/simple-commerce/wiki/Events%5CPostCheckout)
+* [PreCheckout](https://github.com/doublethreedigital/simple-commerce/wiki/Events%5CPreCheckout)
+* [StockRunningLow](https://github.com/doublethreedigital/simple-commerce/wiki/Events%5CStockRunningLow)
+* [StockRunOut](https://github.com/doublethreedigital/simple-commerce/wiki/Events%5CStockRunOut)
+
 **Facades**
 
 **Repositories**
