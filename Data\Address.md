@@ -6,7 +6,7 @@
 * `zipCode`
 * `shippingNote` (optional)
 
-```
+```php
 return new Address('Joe Bloggs', '11 Hawthorn Ave', 'Govan', 'Scotland', 'G10 123');
 ```
 
