@@ -1,0 +1,1 @@
+This facade sits in front of the `CurrencyRepository`.
