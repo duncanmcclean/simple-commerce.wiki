@@ -6,7 +6,7 @@ You may come into situations where you need to interact with Simple Commerce. Ei
 
 This wiki documents Simple Commerce APIs to make it easier to navigate and know how to use.
 
-> If you're looking for Simple Commerce's normal documentation, [head over to our website](https://doublethree.digital/simple-commerce/about).
+> If you're looking for Simple Commerce's normal documentation, [head over to our website](https://sc-docs.doublethree.digital).
 
 ## Repository pattern
 
