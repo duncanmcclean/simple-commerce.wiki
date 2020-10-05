@@ -47,6 +47,7 @@ Behind the scenes, to attach each of the contracts to a repository class, we are
 * [Customer](https://github.com/doublethreedigital/simple-commerce/wiki/Facades%5CCustomer)
 * [Gateway](https://github.com/doublethreedigital/simple-commerce/wiki/Facades%5CGateway)
 * [Product](https://github.com/doublethreedigital/simple-commerce/wiki/Facades%5CProduct)
+* [Shipping](https://github.com/doublethreedigital/simple-commerce/wiki/Facades%5CShipping)
 
 **Repositories**
 
