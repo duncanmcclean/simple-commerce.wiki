@@ -2,7 +2,7 @@
 * **Interface:** [src/Contracts/CartRepository.php](https://github.com/doublethreedigital/simple-commerce/blob/master/src/Contracts/CartRepository.php)
 * **Facade:** Cart
 
-```
+```php
 $cart = Cart::find('84b28c73-3a04-478f-9447-68df026c44fe');
 
 return $cart->toArray();
