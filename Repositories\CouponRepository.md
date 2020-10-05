@@ -12,7 +12,7 @@ return $coupon->toArray();
 This method returns a Laravel Collection of all coupon entries.
 
 ## `make()`
-This method can be used to create a cart entry. It should be followed by the ->save() method.
+This method can be used to create a cart entry. It should be followed by the `->save()` method.
 
 ## `find(string $id)`
 This method finds a coupon with its entry ID.
